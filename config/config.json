@@ -1,0 +1,18 @@
+{
+    "hubspot": {
+      "api_url": "https://api.hubapi.com",
+      "endpoints": {
+        "contacts": "/crm/v3/objects/contacts",
+        "deals": "/crm/v3/objects/deals"
+      }
+    },
+    "email": {
+      "api_url": "https://api.sendgrid.com/v3/mail/send",
+      "from_email": "asadullahmasood1005@gmail.com",
+      "from_name": "AI Agent System"
+    },
+    "groq": {
+      "model": "llama-3.3-70b-versatile",
+      "temperature": 0.7
+    }
+  }
